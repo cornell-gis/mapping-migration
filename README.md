@@ -1,10 +1,12 @@
 # Mapping Migration Data with GIS: A Hands-On Workshop
 
-Workshop 2026-02-25 by Keith Jenkins, GIS Librarian at Mann Library, Cornell University. \
 This document is online at: <https://cornell-gis.github.io/mapping-migration/>
+
+This workshop was created by Keith Jenkins (GIS Librarian, Mann Library) for a 2026-02-25 event with John Zinda (Associate Professor, Global Development) hosted by Migrations Program graduate fellows Kate Foster and Nicole Venker.  The Migrations Program is part of the Einaudi Center for International Studies.
 
 For help after this workshop, contact Keith at kgj2@cornell.edu \
 Or set up a Zoom appointment at <https://guides.library.cornell.edu/gis/help>
+
 
 ## Intro
 
@@ -208,7 +210,7 @@ To export the current map view to an image file:
 
 ## Exporting your map to a PDF file
 
-Exporting to PDF is useful if you are going to print your map, or if you want to do further work in a program like Inkscape or Adobe Illustrator.  The PDF will keep separate layers for each data layer.  Vector layers will remain vectors, and raster layers will remain raster.
+Exporting to PDF is useful if you are going to print your map, or if you want to do further work in a program like Inkscape or Adobe Illustrator.  The PDF will keep separate layers for each data layer.
 
 * Project menu > Import/Export > Export Map to PDF...
 
